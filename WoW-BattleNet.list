@@ -1,0 +1,8 @@
+# Surge Rule Set - confirmed WoW and Battle.net domains
+# Exact domains only. Device and policy scope are configured locally.
+DOMAIN,us.actual.battle.net
+DOMAIN,nydus.battle.net
+DOMAIN,us.version.battle.net
+DOMAIN,level3.blizzard.com
+DOMAIN,us.cdn.blizzard.com
+DOMAIN,level3.ssl.blizzard.com
